@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Background Color Changer</title>
+
+    <script>
+        let isRed = false;
+
+        function changeColor() {
+            if (isRed) {
+                document.body.style.backgroundColor = "green";
+            } else {
+                document.body.style.backgroundColor = "red";
+            }
+
+            isRed = !isRed;
+        }
+    </script>
+</head>
+
+<body>
+
+    <button onclick="changeColor()">
+        Change Background Color
+    </button>
+
+</body>
+</html>
+
